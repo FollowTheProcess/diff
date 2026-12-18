@@ -1,6 +1,6 @@
 module go.followtheprocess.codes/diff
 
-go 1.26
+go 1.27
 
 require (
 	go.followtheprocess.codes/hue v1.2.0

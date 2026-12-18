@@ -10,7 +10,7 @@
 // and new. Unique lines anchor the matching regions, producing cleaner output than
 // standard diff — blank lines and closing braces are not reused as false anchors.
 // The algorithm runs in O(n log n) rather than the standard O(n²).
-package diff // import "go.followtheprocess.codes/diff"
+package diff
 
 import (
 	"bytes"
@@ -215,8 +215,6 @@ func groupIntoHunks(pairs []pair, x, y [][]byte, contextLines int) []Line {
 				count.x++
 				count.y++
 			}
-
-			done = pair{start.x + n, start.y + n}
 
 			result = append(result, chunkHeader(chunk, count))
 			result = append(result, ctext...)
